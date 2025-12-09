@@ -1,0 +1,137 @@
+
+
+                             _   _
+                            (_) | |
+      __ _   _ __   __   __  _  | |
+     / _` | | '_ \  \ \ / / | | | |
+    | (_| | | | | |  \ V /  | | | |
+     \__,_| |_| |_|   \_/   |_| |_|
+
+    1.5.0-stable (1c57854462 2025-11-26T09:16:58.269730000Z)
+    https://github.com/foundry-rs/foundry
+
+Available Accounts
+==================
+
+(0) 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266 (10000.000000000000000000 ETH)
+(1) 0x70997970C51812dc3A010C7d01b50e0d17dc79C8 (10000.000000000000000000 ETH)
+(2) 0x3C44CdDdB6a900fa2b585dd299e03d12FA4293BC (10000.000000000000000000 ETH)
+(3) 0x90F79bf6EB2c4f870365E785982E1f101E93b906 (10000.000000000000000000 ETH)
+(4) 0x15d34AAf54267DB7D7c367839AAf71A00a2C6A65 (10000.000000000000000000 ETH)
+(5) 0x9965507D1a55bcC2695C58ba16FB37d819B0A4dc (10000.000000000000000000 ETH)
+(6) 0x976EA74026E726554dB657fA54763abd0C3a0aa9 (10000.000000000000000000 ETH)
+(7) 0x14dC79964da2C08b23698B3D3cc7Ca32193d9955 (10000.000000000000000000 ETH)
+(8) 0x23618e81E3f5cdF7f54C3d65f7FBc0aBf5B21E8f (10000.000000000000000000 ETH)
+(9) 0xa0Ee7A142d267C1f36714E4a8F75612F20a79720 (10000.000000000000000000 ETH)
+
+Private Keys
+==================
+
+(0) 0xac0974bec39a17e36ba4a6b4d238ff944bacb478cbed5efcae784d7bf4f2ff80
+(1) 0x59c6995e998f97a5a0044966f0945389dc9e86dae88c7a8412f4603b6b78690d
+(2) 0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a
+(3) 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6
+(4) 0x47e179ec197488593b187f80a00eb0da91f1b9d0b13f8733639f19c30a34926a
+(5) 0x8b3a350cf5c34c9194ca85829a2df0ec3153be0318b5e2d3348e872092edffba
+(6) 0x92db14e403b83dfe3df233f83dfa3a0d7096f21ca9b0d6d6b8d88b2b4ec1564e
+(7) 0x4bbbf85ce3377467afe5d46f804f221813b2bb87f24d81f60f1fcdbf7cbf4356
+(8) 0xdbda1821b80551c9d65939329250298aa3472ba22feea921c0cf5d620ea67b97
+(9) 0x2a871d0798f97d79848a013d4936a73bf4cc922c825d33c1cf7073dff6d409c6
+
+Wallet
+==================
+Mnemonic:          test test test test test test test test test test test junk
+Derivation path:   m/44'/60'/0'/0/
+
+
+Chain ID
+==================
+
+31337
+
+Base Fee
+==================
+
+1000000000
+
+Gas Limit
+==================
+
+30000000
+
+Genesis Timestamp
+==================
+
+1764658198
+
+Genesis Number
+==================
+
+0
+
+Listening on 0.0.0.0:8545
+
+    Block Number: 1
+    Block Hash: 0x2d7554fbe7f8cea3dd99ab50e898bada823d40b612085fa5375d3156e62543cc
+    Block Time: "Tue, 2 Dec 2025 06:49:59 +0000"
+
+
+    Block Number: 2
+    Block Hash: 0xb50352d873972da90653980fb85375b76fbdf4263fdb94232cfb1d5d44c3bb93
+    Block Time: "Tue, 2 Dec 2025 06:50:00 +0000"
+
+
+    Block Number: 3
+    Block Hash: 0xc518a76c0a5664d703a27e8d61dc2096a08999c69b1ef8e729eecb43c2f6d377
+    Block Time: "Tue, 2 Dec 2025 06:50:01 +0000"
+
+
+    Block Number: 4
+    Block Hash: 0x7ab04c5e0d0196d091ca89e9536c67daa349d0b6780627eaadb5c0caeaf0cb42
+    Block Time: "Tue, 2 Dec 2025 06:50:02 +0000"
+
+
+    Block Number: 5
+    Block Hash: 0x14a6aeb4b14473c08a449c26c7ff1bc5bd754d8c3cabac36047d96790285abec
+    Block Time: "Tue, 2 Dec 2025 06:50:03 +0000"
+
+
+    Block Number: 6
+    Block Hash: 0x4cd507f784bd4f386276d90d5cea7bcd516539b45f3d60caf17c5a3b35a9f14b
+    Block Time: "Tue, 2 Dec 2025 06:50:04 +0000"
+
+
+    Block Number: 7
+    Block Hash: 0x887434f04610b2a5eaa642deb63624f74fe62f0966db338ab4090df4d1d98830
+    Block Time: "Tue, 2 Dec 2025 06:50:05 +0000"
+
+
+    Block Number: 8
+    Block Hash: 0x4cdbbca05761b4aa6be6580cf9309a7fe182b55f53aebade9f27ac792a86cd8b
+    Block Time: "Tue, 2 Dec 2025 06:50:06 +0000"
+
+
+    Block Number: 9
+    Block Hash: 0xbd92a231207d54135de0e6fbcb2e34c94a83e31cb81ca2d69ee5ea09ce8543d8
+    Block Time: "Tue, 2 Dec 2025 06:50:07 +0000"
+
+
+    Block Number: 10
+    Block Hash: 0x32543732129d4c13bf74d008823d2bbb1f4950806e2b2e50deb5d9f753223264
+    Block Time: "Tue, 2 Dec 2025 06:50:08 +0000"
+
+
+    Block Number: 11
+    Block Hash: 0xf76ca2665949773b07302d38208488d8d94e3e587feba33b75d8c324afdfad91
+    Block Time: "Tue, 2 Dec 2025 06:50:09 +0000"
+
+
+    Block Number: 12
+    Block Hash: 0x5db40cf803eb71a3fdccdaabb3e597194beb41ae41f3eb033b4a2846b30ac722
+    Block Time: "Tue, 2 Dec 2025 06:50:10 +0000"
+
+
+    Block Number: 13
+    Block Hash: 0x90199579759ad220a73d1b16cb1583d1b73cf23121ab5c0d0289fe04ff7041b0
+    Block Time: "Tue, 2 Dec 2025 06:50:11 +0000"
+

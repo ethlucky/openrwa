@@ -1,0 +1,52 @@
+2025/12/02 14:46:41 ⚠️  Blockchain service initialization failed: failed to get chain ID: Post "http://localhost:8545": dial tcp 127.0.0.1:8545: connect: connection refused
+2025/12/02 14:46:41 ✓ Storage service initialized successfully
+[GIN-debug] [WARNING] Creating an Engine instance with the Logger and Recovery middleware already attached.
+
+[GIN-debug] [WARNING] Running in "debug" mode. Switch to "release" mode in production.
+ - using env:	export GIN_MODE=release
+ - using code:	gin.SetMode(gin.ReleaseMode)
+
+[GIN-debug] GET    /health                   --> rwa-backend/internal/api/routes.SetupRoutes.func1 (4 handlers)
+[GIN-debug] POST   /auth/login               --> rwa-backend/internal/api/handlers.(*AuthHandler).Login-fm (4 handlers)
+[GIN-debug] GET    /user/profile             --> rwa-backend/internal/api/handlers.(*AuthHandler).GetProfile-fm (4 handlers)
+[GIN-debug] POST   /user/bind-email          --> rwa-backend/internal/api/handlers.(*AuthHandler).BindEmail-fm (4 handlers)
+[GIN-debug] GET    /assets                   --> rwa-backend/internal/api/handlers.(*AssetHandler).List-fm (4 handlers)
+[GIN-debug] GET    /assets/pending           --> rwa-backend/internal/api/handlers.(*AssetHandler).GetPendingAssets-fm (4 handlers)
+[GIN-debug] GET    /assets/:id               --> rwa-backend/internal/api/handlers.(*AssetHandler).GetByID-fm (4 handlers)
+[GIN-debug] POST   /assets                   --> rwa-backend/internal/api/handlers.(*AssetHandler).Create-fm (4 handlers)
+[GIN-debug] PATCH  /assets/:id/status        --> rwa-backend/internal/api/handlers.(*AssetHandler).UpdateStatus-fm (4 handlers)
+[GIN-debug] PUT    /assets/:id               --> rwa-backend/internal/api/handlers.(*AssetHandler).UpdateAsset-fm (4 handlers)
+[GIN-debug] POST   /admin/assets/:id/preliminary-review --> rwa-backend/internal/api/handlers.(*AssetHandler).AdminPreliminaryReview-fm (4 handlers)
+[GIN-debug] POST   /admin/assets/:id/approve --> rwa-backend/internal/api/handlers.(*AssetHandler).AdminApprove-fm (4 handlers)
+[GIN-debug] POST   /admin/assets/:id/deploy  --> rwa-backend/internal/api/handlers.(*AssetHandler).AdminDeploy-fm (4 handlers)
+[GIN-debug] PUT    /admin/assets/:id/sales   --> rwa-backend/internal/api/handlers.(*AssetHandler).UpdateSalesConfig-fm (4 handlers)
+[GIN-debug] PUT    /admin/assets/:id/tokenomics --> rwa-backend/internal/api/handlers.(*AssetHandler).UpdateTokenomics-fm (4 handlers)
+[GIN-debug] POST   /admin/assets/:id/publish --> rwa-backend/internal/api/handlers.(*AssetHandler).PublishAsset-fm (4 handlers)
+[GIN-debug] GET    /custodian/assets/pending --> rwa-backend/internal/api/handlers.(*AssetHandler).GetPendingCustodianAssets-fm (4 handlers)
+[GIN-debug] POST   /custodian/assets/:id/verify --> rwa-backend/internal/api/handlers.(*AssetHandler).CustodianVerify-fm (4 handlers)
+[GIN-debug] POST   /custodian/assets/:id/reject --> rwa-backend/internal/api/handlers.(*AssetHandler).CustodianReject-fm (4 handlers)
+[GIN-debug] GET    /users/:address           --> rwa-backend/internal/api/handlers.(*UserHandler).GetProfile-fm (4 handlers)
+[GIN-debug] POST   /investments              --> rwa-backend/internal/api/handlers.(*OrderHandler).PlaceOrder-fm (4 handlers)
+[GIN-debug] GET    /investments              --> rwa-backend/internal/api/handlers.(*OrderHandler).ListOrders-fm (4 handlers)
+[GIN-debug] POST   /investments/sign-docs    --> rwa-backend/internal/api/handlers.(*InvestmentHandler).SignDocs-fm (4 handlers)
+[GIN-debug] GET    /investments/check-signature --> rwa-backend/internal/api/handlers.(*InvestmentHandler).CheckSignature-fm (4 handlers)
+[GIN-debug] POST   /investments/mint         --> rwa-backend/internal/api/handlers.(*InvestmentHandler).Mint-fm (4 handlers)
+[GIN-debug] GET    /dashboard/stats          --> rwa-backend/internal/api/handlers.(*DashboardHandler).GetStats-fm (4 handlers)
+[GIN-debug] POST   /upload                   --> rwa-backend/internal/api/handlers.(*UploadHandler).UploadFile-fm (4 handlers)
+[GIN-debug] GET    /upload/:category         --> rwa-backend/internal/api/handlers.(*UploadHandler).ListFiles-fm (4 handlers)
+[GIN-debug] GET    /upload/verify/:hash      --> rwa-backend/internal/api/handlers.(*UploadHandler).VerifyFile-fm (4 handlers)
+[GIN-debug] GET    /upload/presigned/:bucket/:filename --> rwa-backend/internal/api/handlers.(*UploadHandler).GetFilePresignedURL-fm (4 handlers)
+[GIN-debug] DELETE /upload/:category/:filename --> rwa-backend/internal/api/handlers.(*UploadHandler).DeleteFile-fm (4 handlers)
+[GIN-debug] GET    /sensitive/:filename      --> rwa-backend/internal/api/handlers.(*UploadHandler).ServeFile-fm (4 handlers)
+[GIN-debug] GET    /marketing/:filename      --> rwa-backend/internal/api/handlers.(*UploadHandler).ServeFile-fm (4 handlers)
+2025/12/02 14:46:41 Server starting on port 8080
+[GIN-debug] [WARNING] You trusted all proxies, this is NOT safe. We recommend you to set a value.
+Please check https://github.com/gin-gonic/gin/blob/master/docs/doc.md#dont-trust-all-proxies for details.
+[GIN-debug] Listening and serving HTTP on :8080
+[GIN] 2025/12/02 - 14:47:26 | 200 |    3.042458ms |             ::1 | GET      "/assets/13"
+2025/12/02 14:47:28 ERROR: AdminDeploy failed for asset 13: blockchain service not configured - cannot deploy
+[GIN] 2025/12/02 - 14:47:28 | 400 |     839.208µs |             ::1 | POST     "/admin/assets/13/deploy"
+[GIN] 2025/12/02 - 14:50:45 | 200 |    8.108167ms |             ::1 | GET      "/assets/13"
+2025/12/02 14:50:48 ERROR: AdminDeploy failed for asset 13: blockchain service not configured - cannot deploy
+[GIN] 2025/12/02 - 14:50:48 | 400 |    1.954459ms |             ::1 | POST     "/admin/assets/13/deploy"
+signal: interrupt

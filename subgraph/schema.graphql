@@ -1,0 +1,127 @@
+# ===========================================
+# Core Entities
+# ===========================================
+
+type Property @entity {
+  id: ID!                                    # Token contract address (lowercase)
+  symbol: String!
+  name: String!
+  owner: Bytes!
+  totalSupply: BigInt!
+  currentNAV: BigInt!
+  holdersCount: Int!
+  isPaused: Boolean!
+  deployedAt: BigInt!
+  
+  # Relationships
+  navHistory: [NAVRecord!]! @derivedFrom(field: "property")
+  distributions: [DividendDistribution!]! @derivedFrom(field: "property")
+  documents: [Document!]! @derivedFrom(field: "property")
+  transfers: [Transfer!]! @derivedFrom(field: "property")
+  balances: [TokenBalance!]! @derivedFrom(field: "property")
+}
+
+type User @entity {
+  id: ID!                                    # Wallet address (lowercase)
+  isWhitelisted: Boolean!
+  country: Int
+  identityHash: Bytes
+  whitelistedAt: BigInt
+  
+  # Relationships
+  balances: [TokenBalance!]! @derivedFrom(field: "user")
+  transfersFrom: [Transfer!]! @derivedFrom(field: "from")
+  transfersTo: [Transfer!]! @derivedFrom(field: "to")
+  claims: [UserClaimRecord!]! @derivedFrom(field: "user")
+}
+
+# ===========================================
+# Assets & Market Data
+# ===========================================
+
+type NAVRecord @entity {
+  id: ID!                                    # txHash-logIndex
+  property: Property!
+  price: BigInt!
+  timestamp: BigInt!
+  blockNumber: BigInt!
+  txHash: Bytes!
+}
+
+type Document @entity {
+  id: ID!                                    # propertyAddress-nameHash
+  property: Property!
+  name: Bytes!
+  uri: String!
+  contentHash: Bytes!
+  lastUpdated: BigInt!
+  updatedBy: Bytes!
+  txHash: Bytes!
+}
+
+# ===========================================
+# User Portfolio
+# ===========================================
+
+type TokenBalance @entity {
+  id: ID!                                    # userAddress-propertyAddress
+  user: User!
+  property: Property!
+  amount: BigInt!
+  lastUpdated: BigInt!
+}
+
+type Transfer @entity {
+  id: ID!                                    # txHash-logIndex
+  property: Property!
+  from: User!
+  to: User!
+  amount: BigInt!
+  timestamp: BigInt!
+  blockNumber: BigInt!
+  txHash: Bytes!
+}
+
+# ===========================================
+# Dividends & Yield
+# ===========================================
+
+type DividendDistribution @entity {
+  id: ID!                                    # Distribution ID (string)
+  property: Property!
+  totalAmount: BigInt!
+  merkleRoot: Bytes!
+  ipfsReport: String
+  timestamp: BigInt!
+  blockNumber: BigInt!
+  
+  # Relationships
+  claims: [UserClaimRecord!]! @derivedFrom(field: "distribution")
+}
+
+type UserClaimRecord @entity {
+  id: ID!                                    # txHash-logIndex
+  distribution: DividendDistribution!
+  user: User!
+  property: Property!
+  amount: BigInt!
+  timestamp: BigInt!
+  blockNumber: BigInt!
+  txHash: Bytes!
+}
+
+# ===========================================
+# Compliance & Audit
+# ===========================================
+
+type ComplianceLog @entity {
+  id: ID!                                    # txHash-logIndex
+  type: String!                              # "WHITELIST_ADD", "WHITELIST_REMOVE", etc.
+  initiator: Bytes!
+  targetUser: Bytes!
+  country: Int
+  identityHash: Bytes
+  timestamp: BigInt!
+  blockNumber: BigInt!
+  txHash: Bytes!
+}

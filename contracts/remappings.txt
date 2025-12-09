@@ -1,0 +1,5 @@
+@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/
+T-REX/=lib/T-REX/contracts/
+forge-std/=lib/forge-std/src/
+@onchain-id/solidity/=lib/solidity/
+@openzeppelin/contracts-upgradeable/=lib/openzeppelin-contracts-upgradeable/contracts/

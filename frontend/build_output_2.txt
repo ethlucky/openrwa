@@ -1,0 +1,79 @@
+
+> frontend@0.1.0 build
+> next build
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of /Users/eva/package-lock.json as the root directory.
+ To silence this warning, set `turbopack.root` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/turbopack#root-directory for more information.
+ Detected additional lockfiles: 
+   * /Users/eva/Documents/work/rwa/frontend/package-lock.json
+
+   ▲ Next.js 16.0.5 (Turbopack)
+
+   Creating an optimized production build ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+
+> Build error occurred
+Error: Turbopack build failed with 3 errors:
+./Documents/work/rwa/frontend/node_modules/thread-stream/README.md
+Unknown module type
+This module doesn't have an associated type. Use a known file extension, or register a loader for it.
+
+Read more: https://nextjs.org/docs/app/api-reference/next-config-js/turbo#webpack-loaders
+
+
+./Documents/work/rwa/frontend/node_modules/thread-stream/LICENSE:1:5
+Parsing ecmascript source code failed
+[0m[31m[1m>[22m[39m[90m 1 |[39m [33mMIT[39m [33mLicense[39m
+ [90m   |[39m     [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 2 |[39m
+ [90m 3 |[39m [33mCopyright[39m (c) [35m2021[39m [33mMatteo[39m [33mCollina[39m
+ [90m 4 |[39m[0m
+
+Expected ';', '}' or <eof>
+
+Import trace:
+  Client Component SSR:
+    ./Documents/work/rwa/frontend/node_modules/thread-stream/LICENSE [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/thread-stream/index.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/pino/lib/transport.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/pino/pino.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@walletconnect/universal-provider/dist/index.es.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@walletconnect/ethereum-provider/dist/index.es.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@wagmi/connectors/dist/esm/walletConnect.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@rainbow-me/rainbowkit/dist/index.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@rainbow-me/rainbowkit/dist/index.js [Server Component]
+    ./Documents/work/rwa/frontend/app/(dashboard)/layout.tsx [Server Component]
+
+
+./Documents/work/rwa/frontend/node_modules/thread-stream/bench.js:3:15
+Module not found: Can't resolve 'fastbench'
+[0m [90m 1 |[39m [32m'use strict'[39m
+ [90m 2 |[39m
+[31m[1m>[22m[39m[90m 3 |[39m [36mconst[39m bench [33m=[39m require([32m'fastbench'[39m)
+ [90m   |[39m               [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 4 |[39m [36mconst[39m [33mSonicBoom[39m [33m=[39m require([32m'sonic-boom'[39m)
+ [90m 5 |[39m [36mconst[39m [33mThreadStream[39m [33m=[39m require([32m'.'[39m)
+ [90m 6 |[39m [36mconst[39m [33mConsole[39m [33m=[39m require([32m'console'[39m)[33m.[39m[33mConsole[39m[0m
+
+
+
+Import trace:
+  Client Component SSR:
+    ./Documents/work/rwa/frontend/node_modules/thread-stream/bench.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/thread-stream/index.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/pino/lib/transport.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/pino/pino.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@walletconnect/universal-provider/dist/index.es.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@walletconnect/ethereum-provider/dist/index.es.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@wagmi/connectors/dist/esm/walletConnect.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@rainbow-me/rainbowkit/dist/index.js [Client Component SSR]
+    ./Documents/work/rwa/frontend/node_modules/@rainbow-me/rainbowkit/dist/index.js [Server Component]
+    ./Documents/work/rwa/frontend/app/(dashboard)/layout.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

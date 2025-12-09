@@ -1,0 +1,2 @@
+ALTER TABLE assets DROP COLUMN IF EXISTS location;
+ALTER TABLE assets DROP COLUMN IF EXISTS asset_type;
